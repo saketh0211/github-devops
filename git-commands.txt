@@ -1,0 +1,18 @@
+git init
+git add .
+    git status
+ git commit -m "added test"
+   git status
+   rm testing.py 
+  git status
+  git restore testing.py
+  git status
+    history
+
+     git remove -v
+  git remote -v
+  git remote set-url origin 
+  git remote -v
+  git push origin master
+
+  history
